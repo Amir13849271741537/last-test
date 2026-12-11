@@ -1,0 +1,12 @@
+[project]
+name = "artex-research-studio"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "Flask>=3.0.0",
+  "networkx>=3.0",
+  "pypdf>=5.0.0",
+]
+
+[tool.vercel]
+entrypoint = "api_flask:app"
